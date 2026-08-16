@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MovieIndexer.AppHost/MovieIndexer.AppHost.csproj" />
+  <Project Path="MovieIndexer.ServiceDefaults/MovieIndexer.ServiceDefaults.csproj" />
+</Solution>

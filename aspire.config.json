@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "MovieIndexer.AppHost/MovieIndexer.AppHost.csproj"
+  }
+}
